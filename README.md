@@ -1,16 +1,24 @@
-## Hi there 👋
+## Harlie Katz
 
-<!--
-**harliekatz/harliekatz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product operations and AI product work. UC Berkeley, Cognitive Science with a
+Data Science minor.
 
-Here are some ideas to get you started:
+I build working software to think through product problems rather than
+describing them in slides. The three projects below are each a full
+implementation with tests, synthetic data and documented limitations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[spreadsheet-agent](https://github.com/harliekatz/spreadsheet-agent)**
+A merchandising workspace where a plain language request becomes a reviewable
+query plan, and every value in the resulting sheet traces back to the record
+and field it came from.
+
+**[merch-console](https://github.com/harliekatz/merch-console)**
+A merchandising console that joins product, vendor, inventory, pricing and
+sales data, then works out what to reorder, whether a product is profitable
+and whether a promotion is paying for itself.
+
+**[jumpstart](https://github.com/harliekatz/jumpstart)**
+A financial literacy app that places a learner with a short test, then builds a
+lesson path around what they already know and shows why each lesson was chosen.
+
+Portfolio at [harliekatz.netlify.app](https://harliekatz.netlify.app).
