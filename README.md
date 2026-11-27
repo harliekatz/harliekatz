@@ -3,9 +3,6 @@
 Product operations and AI product work. UC Berkeley, Cognitive Science with a
 Data Science minor.
 
-I build working software to think through product problems rather than
-describing them in slides. The three projects below are each a full
-implementation with tests, synthetic data and documented limitations.
 
 **[spreadsheet-agent](https://github.com/harliekatz/spreadsheet-agent)**
 A merchandising workspace where a plain language request becomes a reviewable
